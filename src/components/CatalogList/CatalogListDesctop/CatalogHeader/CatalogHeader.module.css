@@ -1,0 +1,9 @@
+.catalogHeader {
+  color: #000;
+}
+
+.catalogTopRows {
+  display: flex;
+  align-items: flex-end;
+  margin: 0px -10px;
+}

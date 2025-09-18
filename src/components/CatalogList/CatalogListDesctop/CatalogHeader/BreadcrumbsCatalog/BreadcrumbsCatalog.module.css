@@ -1,0 +1,35 @@
+.productGroupMenu {
+  margin: 0 0 10px;
+  font-size: 11px;
+  color: #acacac;
+  line-height: 1.6;
+}
+
+.productGroupMenuItem {
+  display: inline-block;
+}
+.productGroupMenuItemLink {
+  color: #acacac;
+  border: 0;
+}
+.productGroupMenuItemText {
+  color: #acacac;
+  border: 0;
+}
+.productGroupMenuItemLink:hover {
+  color: #545454;
+}
+
+.icon {
+  display: inline-block;
+  font-size: 32px;
+  width: 1em;
+  height: 1em;
+  vertical-align: middle;
+}
+
+.iconChevron {
+  margin: 0 5px;
+  font-size: 8px;
+  fill: currentColor;
+}
